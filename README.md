@@ -57,3 +57,4 @@ To push this project to a remote repository, follow these steps in your terminal
 - **Audio:** Tone.js
 - **Icons:** Lucide React
 - **AI:** Genkit (configured for future extensions)
+# PomodoroZen
